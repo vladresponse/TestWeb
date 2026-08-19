@@ -1,0 +1,32 @@
+.navbarMy {
+    display: flex;
+    background-color: rgb(173, 173, 173);
+}
+.containerList {
+    display: flex;
+    margin: 10px 0;
+    gap: 20px;
+    list-style-type: none;
+}
+
+
+.link {
+    text-decoration: none;
+    color: aliceblue;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 22px;
+}
+
+.primer {
+    color: rgb(155, 153, 153);
+    font-size: 30px;
+}
+
+.inputText {
+    outline: none;
+    border: 1px solid blue;
+}

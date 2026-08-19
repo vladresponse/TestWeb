@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+
+<html en="ru">
+    <head>
+        <meta charset="UTF-8">
+        <link href="style.css" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="script.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <title>Home</title>
+    </head>
+    <body>  
+        <header>
+            <nav class="navbarMy">
+                <div class="logo link"><a href="index.html" class="link">Homepage</a></div>
+                <div class="">
+                    <ul class="containerList">
+                        <li><a class="link"href="game.html">Game</a></li>
+                        <li><a class="link" href="table.html">Table</a></li>
+                        <li><a class="link" href="video.html">Video</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <div style="font-size: 22px; text-align: center; margin: 30px;">
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th scope="col">#</th>
+                            <th scope="col">Name</th>
+                            <th scope="col">Email</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">1</th>
+                            <td>Dima</td>
+                            <td>dima@gmail.com</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">2</th>
+                            <td>Jacob</td>
+                            <td>jacob@gmail.com</td>
+                        </tr>
+                        <tr id="last">
+                            <th scope="row">3</th>
+                            <td>Undo</td>
+                            <td>undo@gmail.com</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div style="display: flex; gap: 20px; align-items: center;">
+                    <div style="display: flex; gap: 20px;" id="addDiv">
+                        <button type="submit" id="add">Add</button>
+                        <div id="name">
+                            <span>Name</span>
+                            <input type="text" class="inputText">
+                        </div>
+                        <div id="email">
+                            <span>Email</span>
+                            <input type="text" class="inputText">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </body>
+</html>
